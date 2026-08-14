@@ -2,7 +2,7 @@
 
 ![banner](docs/banner.svg)
 
-**גרסה 0.4** | Windows 10/11 (64-bit) | Python 3.9+
+**גרסה 0.7** | Windows 10/11 (64-bit) | Python 3.9+
 
 עורך קרדיטים אוטומטי לקבצי שמע: משלב קטעי קרדיט (Credit/Bumper) בתחילת שיעור, באמצעו או בסופו — בעיבוד מרובה קבצים, בכל הפורמטים הפופולריים, עם הטמעת תמונת כיסוי וייצוא ללא איבוד איכות.
 
@@ -122,4 +122,17 @@ pip install -r requirements.txt
 python audio_craft_pro.py
 ```
 
-*AudioCraft Pro v0.4 | Python 3.9+ | Windows 10/11*
+*AudioCraft Pro v0.7 | Python 3.9+ | Windows 10/11*
+
+---
+
+## 🔄 מה היה לפני ומה שופר
+
+**לפני (הגרסה המקורית):** גרסה 0.7 — שילוב קרדיטים (Credit/Bumper) בקבצי שמע: עיבוד מרובה קבצים, כל הפורמטים הפופולריים, הטמעת תמונת כיסוי, עיצוב מ-HTML (`theme.html`).
+
+**מה שופר בגרסה הנוכחית:**
+- הקוד עבר ריפקטורינג ושכתוב (ניהול FFmpeg מקומי לצד ה-EXE, טיפול במטא-דאטה דרך Mutagen, Cover Art)
+- נוספו בדיקות אוטומטיות (`tests/test_audio_craft.py`)
+- נוסף קובץ `AudioCraftPro.spec` + קובץ Inno Setup (`AudioCraftPro_Setup.iss`) + תרגום עברי (`Hebrew.isl`)
+- נבנה ופורסם EXE מוכן (AudioCraftPro.exe) ב-`dist/` — עם הנחיות הורדת FFmpeg ב-README
+- נוסף רישיון + README מפורט בעברית עם באנר וקישור הורדה
